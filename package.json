@@ -1,0 +1,56 @@
+{
+  "name": "prospect-research-agent",
+  "version": "1.0.0",
+  "description": "AI-powered prospect research and lead generation agent based on Lessie.ai",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "leadforge": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/cli.ts",
+    "dev": "nodemon --exec ts-node src/cli.ts",
+    "setup:db": "ts-node scripts/setup-db.ts",
+    "setup:db:direct": "ts-node scripts/setup-db-direct.ts",
+    "setup:db:manual": "ts-node scripts/setup-db-manual.ts",
+    "setup:supabase": "ts-node scripts/setup-supabase.ts",
+    "save-schema": "ts-node scripts/copy-schema.ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/**/*.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "lead-generation",
+    "prospect-research",
+    "ai-agent",
+    "outreach",
+    "sales",
+    "lessie-ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.88.0",
+    "@supabase/supabase-js": "^2.103.0",
+    "@types/node": "^25.6.0",
+    "axios": "^1.15.0",
+    "cheerio": "^1.2.0",
+    "concurrently": "^9.2.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "openai": "^6.34.0",
+    "pg": "^8.20.0",
+    "playwright": "^1.59.1",
+    "puppeteer": "^24.40.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2",
+    "winston": "^3.19.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0"
+  }
+}
