@@ -48,34 +48,3 @@ lerna-debug.log*
 *.sublime-workspace
 .DS_Store
 .AppleDouble
-.LSOverride
-
-# System Files
-Thumbs.db
-Desktop.ini
-.cache/
-
-# Temporary Files
-*.tmp
-*.temp
-*.bak
-~*
-
-# Database
-*.db
-*.sqlite
-*.sqlite3
-
-# OS Specific
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-
-# Supabase & Setup Files
-supabase-setup.mjs
-audit-supabase.mjs
-SUPABASE_VERIFICATION.md
-SAFE_SETUP.md
