@@ -73,3 +73,9 @@ Desktop.ini
 .Spotlight-V100
 .Trashes
 ehthumbs.db
+
+# Supabase & Setup Files
+supabase-setup.mjs
+audit-supabase.mjs
+SUPABASE_VERIFICATION.md
+SAFE_SETUP.md
